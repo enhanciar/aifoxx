@@ -52667,5 +52667,57 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "id": "1027",
+    "name": "Enhanciar",
+    "slug": "enhanciar",
+    "category": "Productivity",
+    "subcategory": "Knowledge Management",
+    "description": "Enhanciar is a company brain that connects to Slack, Gmail, Google Drive, Notion, Jira, Linear, GitHub, Zendesk and Postgres. Ask a question in plain English and get an answer with a link to every source, then it drafts the follow-up (reply, ticket, doc or calendar event) and waits for a person to approve it.",
+    "url": "https://enhanciar.in",
+    "tags": [
+      "knowledge management",
+      "enterprise search",
+      "company brain",
+      "slack",
+      "mcp"
+    ],
+    "pricing": "Paid",
+    "featured": false,
+    "status": "active",
+    "last_verified": "2026-12-31",
+    "access_methods": [
+      "Web App",
+      "Slack",
+      "API",
+      "MCP Server"
+    ],
+    "compliance": {
+      "soc2": null,
+      "iso27001": null,
+      "gdpr": null,
+      "hipaa": null
+    },
+    "data_storage": {
+      "region": null,
+      "trains_on_data": null,
+      "self_hostable": null
+    },
+    "pricing_detail": {
+      "free_tier": null,
+      "paid_plans": "$35 per person a month, or $315 per person a year paid once; Enterprise is custom",
+      "api_cost": null
+    },
+    "use_cases": [
+      "Answering team questions from Slack, email, docs and tickets with source links",
+      "Drafting replies, tickets and docs that wait for approval",
+      "Helping new hires find who owns what",
+      "Reviewing pull requests with the whole codebase as context",
+      "Asking company knowledge from Claude or Cursor through the MCP server"
+    ],
+    "not_good_for": [],
+    "industries": [],
+    "compliance_sources": {}
   }
 ]
